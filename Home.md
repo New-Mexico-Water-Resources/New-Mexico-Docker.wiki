@@ -34,7 +34,7 @@ sshkey
 
 ***
 
-We will start by installing WSL
+We will start by [installing WSL](https://github.com/New-Mexico-Water-Resources/New-Mexico-Docker/wiki/1.-Installing-WSL)
 
 
 
