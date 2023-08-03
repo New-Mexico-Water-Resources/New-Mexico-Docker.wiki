@@ -1,5 +1,5 @@
 # Welcome to the New-Mexico-Docker wiki!
-## We are going to walk through every process to get the New Mexico Water Rights ET Tool up and running on a Windows machine
+We are going to walk through every process to get the New Mexico Water Rights ET Tool up and running on a Windows machine
 
 First some useful keywords we will be using during this process.
 
