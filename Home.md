@@ -1,7 +1,9 @@
 # Welcome to the New-Mexico-Docker wiki!
 ## We are going to walk through every process to get the New Mexico Water Rights ET Tool up and running on a Windows machine
 
-# Keywords
+First some useful keywords we will be using during this process.
+
+### Keywords
 WSL
 > Windows Subsystem for Linux, the tool runs on the root of our computer, which is difficult to access only using the basic Windows operating system. We will be using a Linux interface to interact with this subsystem.
 
@@ -29,6 +31,8 @@ Git Clone
 sshkey 
 > Git Hub security protocol, which is often required to successfully git clone through WSL
 
+
+We will start by installing WSL
 
 
 
